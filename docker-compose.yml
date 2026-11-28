@@ -9,7 +9,20 @@ services:
     ports:
       - "27017:27017"
     volumes:
-      - mongo_data:/data/db
+      - backend:/data/db
+
+  rabbitmq:
+    image: rabbitmq:latest
+    container_name: rabbitmq_container
+    environment:
+      RABBITMQ_DEFAULT_USER: guest
+      RABBITMQ_DEFAULT_PASS: guest
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+    volumes:
+      - backend:/var/lib/rabbitmq
+    restart: unless-stopped
 
 volumes:
-  mongo_data:
+  backend:

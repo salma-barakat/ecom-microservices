@@ -1,20 +1,25 @@
-2026-11-11T19:36:06.090+02:00  INFO 33032 --- [product-service] [restartedMain] c.ecommerce.product.ProductApplication   : Starting ProductApplication using Java 21.0.11 with PID 33032 (/home/salma/Desktop/ecom-microservices/product/target/classes started by salma in /home/salma/Desktop/ecom-microservices)
-2026-11-11T19:36:06.098+02:00  INFO 33032 --- [product-service] [restartedMain] c.ecommerce.product.ProductApplication   : No active profile set, falling back to 1 default profile: "default"
-2026-11-11T19:36:06.170+02:00  INFO 33032 --- [product-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
-2026-11-11T19:36:06.170+02:00  INFO 33032 --- [product-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
-2026-11-11T19:36:06.859+02:00  INFO 33032 --- [product-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
-2026-11-11T19:36:06.906+02:00  INFO 33032 --- [product-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 38 ms. Found 1 JPA repository interface.
-2026-11-11T19:36:07.357+02:00  INFO 33032 --- [product-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
-2026-11-11T19:36:07.369+02:00  INFO 33032 --- [product-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-11-11T19:36:07.369+02:00  INFO 33032 --- [product-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-11-11T19:36:07.396+02:00  INFO 33032 --- [product-service] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1225 ms
-2026-11-11T19:36:07.545+02:00  INFO 33032 --- [product-service] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
-2026-11-11T19:36:07.591+02:00  INFO 33032 --- [product-service] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
-2026-11-11T19:36:07.914+02:00  INFO 33032 --- [product-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
-2026-11-11T19:36:07.938+02:00  INFO 33032 --- [product-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-11-11T19:36:08.221+02:00  INFO 33032 --- [product-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@57744d15
-2026-11-11T19:36:08.222+02:00  INFO 33032 --- [product-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-11-11T19:36:08.277+02:00  INFO 33032 --- [product-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+2026-11-28T21:03:01.970+02:00  INFO 7816 --- [product-service] [restartedMain] c.ecommerce.product.ProductApplication   : Starting ProductApplication using Java 21.0.11 with PID 7816 (/home/salma/Desktop/ecom-microservices/product/target/classes started by salma in /home/salma/Desktop/ecom-microservices)
+2026-11-28T21:03:01.979+02:00  INFO 7816 --- [product-service] [restartedMain] c.ecommerce.product.ProductApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-11-28T21:03:02.090+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-11-28T21:03:02.093+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=product-service, profiles=[default], label=null, version=null, state=null
+2026-11-28T21:03:02.102+02:00  INFO 7816 --- [product-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-11-28T21:03:02.103+02:00  INFO 7816 --- [product-service] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-11-28T21:03:04.915+02:00  INFO 7816 --- [product-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-28T21:03:05.210+02:00  INFO 7816 --- [product-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 280 ms. Found 1 JPA repository interface.
+2026-11-28T21:03:05.849+02:00  INFO 7816 --- [product-service] [restartedMain] faultConfiguringBeanFactoryPostProcessor : No bean named 'errorChannel' has been explicitly defined. Therefore, a default PublishSubscribeChannel will be created.
+2026-11-28T21:03:05.867+02:00  INFO 7816 --- [product-service] [restartedMain] faultConfiguringBeanFactoryPostProcessor : No bean named 'integrationHeaderChannelRegistry' has been explicitly defined. Therefore, a default DefaultHeaderChannelRegistry will be created.
+2026-11-28T21:03:05.954+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=5bf92f4c-236c-3b18-892e-cbf8c3b9beba
+2026-11-28T21:03:07.567+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-11-28T21:03:07.618+02:00  INFO 7816 --- [product-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-28T21:03:07.621+02:00  INFO 7816 --- [product-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-28T21:03:07.754+02:00  INFO 7816 --- [product-service] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5650 ms
+2026-11-28T21:03:08.846+02:00  INFO 7816 --- [product-service] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-28T21:03:09.108+02:00  INFO 7816 --- [product-service] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.13.Final
+2026-11-28T21:03:10.871+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-28T21:03:10.999+02:00  INFO 7816 --- [product-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-28T21:03:11.809+02:00  INFO 7816 --- [product-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@3b59a0cc
+2026-11-28T21:03:11.811+02:00  INFO 7816 --- [product-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-28T21:03:11.944+02:00  INFO 7816 --- [product-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
 	Database JDBC URL [jdbc:postgresql://localhost:5432/productservice]
 	Database driver: PostgreSQL JDBC Driver
 	Database dialect: PostgreSQLDialect
@@ -26,24 +31,207 @@
 	Pool: DataSourceConnectionProvider
 	Minimum pool size: undefined/unknown
 	Maximum pool size: undefined/unknown
-2026-11-11T19:36:09.478+02:00  INFO 33032 --- [product-service] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
-2026-11-11T19:36:09.537+02:00  INFO 33032 --- [product-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
-2026-11-11T19:36:09.619+02:00  INFO 33032 --- [product-service] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
-2026-11-11T19:36:10.764+02:00  INFO 33032 --- [product-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
-2026-11-11T19:36:10.769+02:00  INFO 33032 --- [product-service] [restartedMain] c.ecommerce.product.ProductApplication   : Started ProductApplication in 5.307 seconds (process running for 6.408)
-2026-11-11T19:37:00.030+02:00  INFO 33032 --- [product-service] [http-nio-8081-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
-2026-11-11T19:37:00.030+02:00  INFO 33032 --- [product-service] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
-2026-11-11T19:37:00.031+02:00  INFO 33032 --- [product-service] [http-nio-8081-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
-2026-11-11T19:37:00.053+02:00  INFO 33032 --- [product-service] [http-nio-8081-exec-2] c.e.product.service.ProductService       : Fetching all products
-2026-11-11T19:37:08.638+02:00  INFO 33032 --- [product-service] [http-nio-8081-exec-3] c.e.product.service.ProductService       : Adding new product with name: Inspiron
-2026-11-11T19:37:08.638+02:00  INFO 33032 --- [product-service] [http-nio-8081-exec-3] c.e.product.service.ProductService       : product data is: Product{id=null, name='Inspiron', description='Powerful laptop', brand='HP', category='Electronics', price=1999.99, releaseDate=2026-09-08, available=true, quantity=18, imageName='null', imageType='null', imageData=null, imageUpdatedAt=null}
-2026-11-11T19:37:27.093+02:00  INFO 33032 --- [product-service] [http-nio-8081-exec-4] c.e.product.service.ProductService       : Inside searchProducts: fetching product with keyword insp
-2026-11-11T19:37:36.917+02:00  INFO 33032 --- [product-service] [http-nio-8081-exec-5] c.e.product.service.ProductService       : Inside searchProducts: fetching product with keyword p
-2026-11-11T19:37:43.514+02:00  INFO 33032 --- [product-service] [http-nio-8081-exec-6] c.e.product.service.ProductService       : Inside searchProducts: fetching product with keyword x
-2026-11-11T19:37:49.465+02:00  INFO 33032 --- [product-service] [http-nio-8081-exec-7] c.e.product.service.ProductService       : Fetching all products
-2026-11-11T19:38:07.410+02:00  INFO 33032 --- [product-service] [http-nio-8081-exec-8] c.e.product.service.ProductService       : Fetching product with id 8b8b9ee8-3d46-4d7c-8de2-f9b4adabb9fe
-2026-11-11T19:41:53.192+02:00  INFO 33032 --- [product-service] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-11-11T19:41:53.199+02:00  INFO 33032 --- [product-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-11-11T19:41:53.210+02:00  INFO 33032 --- [product-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
-2026-11-11T19:41:53.217+02:00  INFO 33032 --- [product-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-11-11T19:41:53.250+02:00  INFO 33032 --- [product-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-11-28T21:03:13.691+02:00  INFO 7816 --- [product-service] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-28T21:03:13.861+02:00  INFO 7816 --- [product-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-28T21:03:14.021+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-28T21:03:16.282+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.s.m.DirectWithAttributesChannel    : Channel 'product-service.springCloudBusInput' has 1 subscriber(s).
+2026-11-28T21:03:18.387+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 22 endpoints beneath base path '/actuator'
+2026-11-28T21:03:18.980+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageChannel errorChannel
+2026-11-28T21:03:18.997+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageChannel springCloudBusInput
+2026-11-28T21:03:19.017+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageChannel nullChannel
+2026-11-28T21:03:19.032+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageHandler _org.springframework.integration.errorLogger
+2026-11-28T21:03:19.092+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.i.endpoint.EventDrivenConsumer       : Adding {logging-channel-adapter:_org.springframework.integration.errorLogger} as a subscriber to the 'errorChannel' channel
+2026-11-28T21:03:19.096+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.i.channel.PublishSubscribeChannel    : Channel 'product-service.errorChannel' has 1 subscriber(s).
+2026-11-28T21:03:19.097+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.i.endpoint.EventDrivenConsumer       : started bean '_org.springframework.integration.errorLogger'
+2026-11-28T21:03:19.206+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.s.binder.DefaultBinderFactory      : Creating binder: rabbit
+2026-11-28T21:03:19.213+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.s.binder.DefaultBinderFactory      : Constructing binder child context for rabbit
+2026-11-28T21:03:19.599+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.s.binder.DefaultBinderFactory      : Caching the binder: rabbit
+2026-11-28T21:03:19.639+02:00  INFO 7816 --- [product-service] [restartedMain] c.s.b.r.p.RabbitExchangeQueueProvisioner : declaring queue for inbound: springCloudBus.anonymous.lyMBT0xgQC-l_w4soTGPWA, bound to: springCloudBus
+2026-11-28T21:03:19.657+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2026-11-28T21:03:19.908+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory#63731cfd:0/SimpleConnection@313a3409 [delegate=amqp://guest@127.0.0.1:5672/, localPort=56268]
+2026-11-28T21:03:20.199+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.stream.binder.BinderErrorChannel   : Channel 'rabbit-1597304512.springCloudBusInput.errors' has 1 subscriber(s).
+2026-11-28T21:03:20.204+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.stream.binder.BinderErrorChannel   : Channel 'rabbit-1597304512.springCloudBusInput.errors' has 2 subscriber(s).
+2026-11-28T21:03:20.298+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.i.a.i.AmqpInboundChannelAdapter      : started bean 'inbound.springCloudBus.anonymous.lyMBT0xgQC-l_w4soTGPWA'
+2026-11-28T21:03:20.356+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-11-28T21:03:20.547+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageChannel rabbit-1597304512.springCloudBusInput.errors
+2026-11-28T21:03:20.584+02:00  INFO 7816 --- [product-service] [restartedMain] c.ecommerce.product.ProductApplication   : Started ProductApplication in 20.084 seconds (process running for 21.326)
+2026-11-28T21:03:21.368+02:00  INFO 7816 --- [product-service] [RMI TCP Connection(1)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-28T21:03:21.371+02:00  INFO 7816 --- [product-service] [RMI TCP Connection(1)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-28T21:03:21.390+02:00  INFO 7816 --- [product-service] [RMI TCP Connection(1)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 19 ms
+2026-11-28T21:06:48.691+02:00  INFO 7816 --- [product-service] [http-nio-8081-exec-1] c.e.p.exception.GlobalExceptionHandler   : Inside handleGeneralException: getting msg No static resource application.yaml for request '/application.yaml'.
+2026-11-28T21:06:48.786+02:00  WARN 7816 --- [product-service] [http-nio-8081-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource application.yaml for request '/application.yaml'.]
+2026-11-28T21:06:49.102+02:00  INFO 7816 --- [product-service] [http-nio-8081-exec-2] c.e.p.exception.GlobalExceptionHandler   : Inside handleGeneralException: getting msg No static resource favicon.ico for request '/favicon.ico'.
+2026-11-28T21:06:49.104+02:00  WARN 7816 --- [product-service] [http-nio-8081-exec-2] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.servlet.resource.NoResourceFoundException: No static resource favicon.ico for request '/favicon.ico'.]
+2026-11-28T21:11:04.254+02:00  INFO 7816 --- [product-service] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-11-28T21:11:04.381+02:00  INFO 7816 --- [product-service] [Thread-1] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-28T21:11:04.386+02:00  INFO 7816 --- [product-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-28T21:11:04.421+02:00  INFO 7816 --- [product-service] [Thread-1] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+2026-11-28T21:11:05.387+02:00  INFO 7816 --- [product-service] [Thread-1] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+2026-11-28T21:11:05.389+02:00  INFO 7816 --- [product-service] [Thread-1] o.s.i.a.i.AmqpInboundChannelAdapter      : stopped bean 'inbound.springCloudBus.anonymous.lyMBT0xgQC-l_w4soTGPWA'
+2026-11-28T21:11:05.414+02:00  INFO 7816 --- [product-service] [Thread-1] o.s.c.stream.binder.BinderErrorChannel   : Channel 'product-service.rabbit-1597304512.springCloudBusInput.errors' has 1 subscriber(s).
+2026-11-28T21:11:05.417+02:00  INFO 7816 --- [product-service] [Thread-1] o.s.c.stream.binder.BinderErrorChannel   : Channel 'product-service.rabbit-1597304512.springCloudBusInput.errors' has 0 subscriber(s).
+2026-11-28T21:11:05.490+02:00  INFO 7816 --- [product-service] [Thread-1] o.s.i.endpoint.EventDrivenConsumer       : Removing {logging-channel-adapter:_org.springframework.integration.errorLogger} as a subscriber to the 'errorChannel' channel
+2026-11-28T21:11:05.490+02:00  INFO 7816 --- [product-service] [Thread-1] o.s.i.channel.PublishSubscribeChannel    : Channel 'product-service.errorChannel' has 0 subscriber(s).
+2026-11-28T21:11:05.491+02:00  INFO 7816 --- [product-service] [Thread-1] o.s.i.endpoint.EventDrivenConsumer       : stopped bean '_org.springframework.integration.errorLogger'
+2026-11-28T21:11:05.514+02:00  INFO 7816 --- [product-service] [Thread-1] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-28T21:11:05.558+02:00  INFO 7816 --- [product-service] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-11-28T21:11:05.596+02:00  INFO 7816 --- [product-service] [Thread-1] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-11-28T21:11:10.305+02:00  INFO 7816 --- [product-service] [restartedMain] c.ecommerce.product.ProductApplication   : Starting ProductApplication v2.0.0 using Java 21.0.11 with PID 7816 (/home/salma/Desktop/ecom-microservices/product/target/classes started by salma in /home/salma/Desktop/ecom-microservices)
+2026-11-28T21:11:10.306+02:00  INFO 7816 --- [product-service] [restartedMain] c.ecommerce.product.ProductApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-11-28T21:11:10.310+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-11-28T21:11:10.310+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=product-service, profiles=[default], label=null, version=null, state=null
+2026-11-28T21:11:11.373+02:00  INFO 7816 --- [product-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-28T21:11:11.395+02:00  INFO 7816 --- [product-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 17 ms. Found 1 JPA repository interface.
+2026-11-28T21:11:11.804+02:00  INFO 7816 --- [product-service] [restartedMain] faultConfiguringBeanFactoryPostProcessor : No bean named 'errorChannel' has been explicitly defined. Therefore, a default PublishSubscribeChannel will be created.
+2026-11-28T21:11:11.806+02:00  INFO 7816 --- [product-service] [restartedMain] faultConfiguringBeanFactoryPostProcessor : No bean named 'integrationHeaderChannelRegistry' has been explicitly defined. Therefore, a default DefaultHeaderChannelRegistry will be created.
+2026-11-28T21:11:11.886+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=5bf92f4c-236c-3b18-892e-cbf8c3b9beba
+2026-11-28T21:11:12.248+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-11-28T21:11:12.251+02:00  INFO 7816 --- [product-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-28T21:11:12.251+02:00  INFO 7816 --- [product-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-28T21:11:12.287+02:00  INFO 7816 --- [product-service] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1974 ms
+2026-11-28T21:11:12.476+02:00  INFO 7816 --- [product-service] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-28T21:11:12.533+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-28T21:11:12.536+02:00  INFO 7816 --- [product-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-11-28T21:11:12.638+02:00  INFO 7816 --- [product-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection org.postgresql.jdbc.PgConnection@60a90312
+2026-11-28T21:11:12.639+02:00  INFO 7816 --- [product-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-11-28T21:11:12.695+02:00  INFO 7816 --- [product-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/productservice]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.14
+	Default catalog/schema: productservice/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-28T21:11:12.861+02:00  INFO 7816 --- [product-service] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-28T21:11:12.955+02:00  INFO 7816 --- [product-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-28T21:11:13.646+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.s.m.DirectWithAttributesChannel    : Channel 'product-service.springCloudBusInput' has 1 subscriber(s).
+2026-11-28T21:11:14.299+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 22 endpoints beneath base path '/actuator'
+2026-11-28T21:11:14.410+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageChannel errorChannel
+2026-11-28T21:11:14.417+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageChannel springCloudBusInput
+2026-11-28T21:11:14.424+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageChannel nullChannel
+2026-11-28T21:11:14.431+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageHandler _org.springframework.integration.errorLogger
+2026-11-28T21:11:14.441+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.i.endpoint.EventDrivenConsumer       : Adding {logging-channel-adapter:_org.springframework.integration.errorLogger} as a subscriber to the 'errorChannel' channel
+2026-11-28T21:11:14.441+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.i.channel.PublishSubscribeChannel    : Channel 'product-service.errorChannel' has 1 subscriber(s).
+2026-11-28T21:11:14.441+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.i.endpoint.EventDrivenConsumer       : started bean '_org.springframework.integration.errorLogger'
+2026-11-28T21:11:14.443+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.s.binder.DefaultBinderFactory      : Creating binder: rabbit
+2026-11-28T21:11:14.443+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.s.binder.DefaultBinderFactory      : Constructing binder child context for rabbit
+2026-11-28T21:11:14.496+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.s.binder.DefaultBinderFactory      : Caching the binder: rabbit
+2026-11-28T21:11:14.504+02:00  INFO 7816 --- [product-service] [restartedMain] c.s.b.r.p.RabbitExchangeQueueProvisioner : declaring queue for inbound: springCloudBus.anonymous.kNNwbpoVS2GEZPmJ8cizFA, bound to: springCloudBus
+2026-11-28T21:11:14.504+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2026-11-28T21:11:14.517+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory#596a4219:0/SimpleConnection@120ae817 [delegate=amqp://guest@127.0.0.1:5672/, localPort=38896]
+2026-11-28T21:11:14.539+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.stream.binder.BinderErrorChannel   : Channel 'rabbit-2071289632.springCloudBusInput.errors' has 1 subscriber(s).
+2026-11-28T21:11:14.539+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.stream.binder.BinderErrorChannel   : Channel 'rabbit-2071289632.springCloudBusInput.errors' has 2 subscriber(s).
+2026-11-28T21:11:14.549+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.i.a.i.AmqpInboundChannelAdapter      : started bean 'inbound.springCloudBus.anonymous.kNNwbpoVS2GEZPmJ8cizFA'
+2026-11-28T21:11:14.554+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-11-28T21:11:14.676+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageChannel rabbit-2071289632.springCloudBusInput.errors
+2026-11-28T21:11:14.686+02:00  INFO 7816 --- [product-service] [restartedMain] c.ecommerce.product.ProductApplication   : Started ProductApplication in 8.526 seconds (process running for 495.427)
+2026-11-28T21:11:14.690+02:00  INFO 7816 --- [product-service] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-11-28T21:11:41.561+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.kNNwbpoVS2GEZPmJ8cizFA-1] o.s.cloud.bus.event.RefreshListener      : Received remote refresh request.
+2026-11-28T21:11:41.581+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.kNNwbpoVS2GEZPmJ8cizFA-1] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-11-28T21:11:41.614+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.kNNwbpoVS2GEZPmJ8cizFA-1] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=product-service, profiles=[default], label=null, version=null, state=null
+2026-11-28T21:11:41.678+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.kNNwbpoVS2GEZPmJ8cizFA-1] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-11-28T21:11:41.877+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.kNNwbpoVS2GEZPmJ8cizFA-1] o.s.cloud.bus.event.RefreshListener      : Keys refreshed []
+2026-11-28T21:11:41.920+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.kNNwbpoVS2GEZPmJ8cizFA-1] o.s.c.s.m.DirectWithAttributesChannel    : Channel 'product-service.springCloudBusOutput' has 1 subscriber(s).
+2026-11-28T21:11:41.979+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.kNNwbpoVS2GEZPmJ8cizFA-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2026-11-28T21:11:41.988+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.kNNwbpoVS2GEZPmJ8cizFA-1] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory.publisher#18a2bd25:0/SimpleConnection@13d45fb1 [delegate=amqp://guest@127.0.0.1:5672/, localPort=60064]
+2026-11-28T21:11:41.995+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.kNNwbpoVS2GEZPmJ8cizFA-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (springCloudBus.anonymous.kNNwbpoVS2GEZPmJ8cizFA) durable:false, auto-delete:true, exclusive:true. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-11-28T21:14:10.721+02:00  INFO 7816 --- [product-service] [File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 1 class path change (0 additions, 0 deletions, 1 modification)
+2026-11-28T21:14:10.724+02:00  INFO 7816 --- [product-service] [Thread-7] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-28T21:14:10.725+02:00  INFO 7816 --- [product-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-28T21:14:10.731+02:00  INFO 7816 --- [product-service] [Thread-7] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+2026-11-28T21:14:11.063+02:00  INFO 7816 --- [product-service] [Thread-7] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+2026-11-28T21:14:11.063+02:00  INFO 7816 --- [product-service] [Thread-7] o.s.i.a.i.AmqpInboundChannelAdapter      : stopped bean 'inbound.springCloudBus.anonymous.kNNwbpoVS2GEZPmJ8cizFA'
+2026-11-28T21:14:11.065+02:00  INFO 7816 --- [product-service] [Thread-7] o.s.c.stream.binder.BinderErrorChannel   : Channel 'product-service.rabbit-2071289632.springCloudBusInput.errors' has 1 subscriber(s).
+2026-11-28T21:14:11.066+02:00  INFO 7816 --- [product-service] [Thread-7] o.s.c.stream.binder.BinderErrorChannel   : Channel 'product-service.rabbit-2071289632.springCloudBusInput.errors' has 0 subscriber(s).
+2026-11-28T21:14:11.079+02:00  INFO 7816 --- [product-service] [Thread-7] o.s.i.endpoint.EventDrivenConsumer       : Removing {logging-channel-adapter:_org.springframework.integration.errorLogger} as a subscriber to the 'errorChannel' channel
+2026-11-28T21:14:11.079+02:00  INFO 7816 --- [product-service] [Thread-7] o.s.i.channel.PublishSubscribeChannel    : Channel 'product-service.errorChannel' has 0 subscriber(s).
+2026-11-28T21:14:11.079+02:00  INFO 7816 --- [product-service] [Thread-7] o.s.i.endpoint.EventDrivenConsumer       : stopped bean '_org.springframework.integration.errorLogger'
+2026-11-28T21:14:11.086+02:00  INFO 7816 --- [product-service] [Thread-7] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-28T21:14:11.088+02:00  INFO 7816 --- [product-service] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown initiated...
+2026-11-28T21:14:11.099+02:00  INFO 7816 --- [product-service] [Thread-7] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Shutdown completed.
+2026-11-28T21:14:11.336+02:00  INFO 7816 --- [product-service] [restartedMain] c.ecommerce.product.ProductApplication   : Starting ProductApplication v2.0 using Java 21.0.11 with PID 7816 (/home/salma/Desktop/ecom-microservices/product/target/classes started by salma in /home/salma/Desktop/ecom-microservices)
+2026-11-28T21:14:11.336+02:00  INFO 7816 --- [product-service] [restartedMain] c.ecommerce.product.ProductApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-11-28T21:14:11.338+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-11-28T21:14:11.338+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=product-service, profiles=[default], label=null, version=null, state=null
+2026-11-28T21:14:11.593+02:00  INFO 7816 --- [product-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-28T21:14:11.599+02:00  INFO 7816 --- [product-service] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 3 ms. Found 1 JPA repository interface.
+2026-11-28T21:14:11.689+02:00  INFO 7816 --- [product-service] [restartedMain] faultConfiguringBeanFactoryPostProcessor : No bean named 'errorChannel' has been explicitly defined. Therefore, a default PublishSubscribeChannel will be created.
+2026-11-28T21:14:11.689+02:00  INFO 7816 --- [product-service] [restartedMain] faultConfiguringBeanFactoryPostProcessor : No bean named 'integrationHeaderChannelRegistry' has been explicitly defined. Therefore, a default DefaultHeaderChannelRegistry will be created.
+2026-11-28T21:14:11.696+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=5bf92f4c-236c-3b18-892e-cbf8c3b9beba
+2026-11-28T21:14:11.807+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-11-28T21:14:11.808+02:00  INFO 7816 --- [product-service] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-28T21:14:11.808+02:00  INFO 7816 --- [product-service] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-11-28T21:14:11.834+02:00  INFO 7816 --- [product-service] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 495 ms
+2026-11-28T21:14:11.980+02:00  INFO 7816 --- [product-service] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-28T21:14:11.997+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-28T21:14:11.997+02:00  INFO 7816 --- [product-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Starting...
+2026-11-28T21:14:12.023+02:00  INFO 7816 --- [product-service] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-3 - Added connection org.postgresql.jdbc.PgConnection@6622beb4
+2026-11-28T21:14:12.024+02:00  INFO 7816 --- [product-service] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Start completed.
+2026-11-28T21:14:12.028+02:00  INFO 7816 --- [product-service] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://localhost:5432/productservice]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.14
+	Default catalog/schema: productservice/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-28T21:14:12.073+02:00  INFO 7816 --- [product-service] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-28T21:14:12.087+02:00  INFO 7816 --- [product-service] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-28T21:14:12.474+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.s.m.DirectWithAttributesChannel    : Channel 'product-service.springCloudBusInput' has 1 subscriber(s).
+2026-11-28T21:14:12.901+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 22 endpoints beneath base path '/actuator'
+2026-11-28T21:14:13.000+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageChannel errorChannel
+2026-11-28T21:14:13.005+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageChannel springCloudBusInput
+2026-11-28T21:14:13.008+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageChannel nullChannel
+2026-11-28T21:14:13.013+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageHandler _org.springframework.integration.errorLogger
+2026-11-28T21:14:13.024+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.i.endpoint.EventDrivenConsumer       : Adding {logging-channel-adapter:_org.springframework.integration.errorLogger} as a subscriber to the 'errorChannel' channel
+2026-11-28T21:14:13.024+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.i.channel.PublishSubscribeChannel    : Channel 'product-service.errorChannel' has 1 subscriber(s).
+2026-11-28T21:14:13.024+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.i.endpoint.EventDrivenConsumer       : started bean '_org.springframework.integration.errorLogger'
+2026-11-28T21:14:13.025+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.s.binder.DefaultBinderFactory      : Creating binder: rabbit
+2026-11-28T21:14:13.025+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.s.binder.DefaultBinderFactory      : Constructing binder child context for rabbit
+2026-11-28T21:14:13.073+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.s.binder.DefaultBinderFactory      : Caching the binder: rabbit
+2026-11-28T21:14:13.077+02:00  INFO 7816 --- [product-service] [restartedMain] c.s.b.r.p.RabbitExchangeQueueProvisioner : declaring queue for inbound: springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ, bound to: springCloudBus
+2026-11-28T21:14:13.078+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2026-11-28T21:14:13.087+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory#40b37b9e:0/SimpleConnection@32986d9b [delegate=amqp://guest@127.0.0.1:5672/, localPort=42740]
+2026-11-28T21:14:13.098+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.stream.binder.BinderErrorChannel   : Channel 'rabbit-2011496449.springCloudBusInput.errors' has 1 subscriber(s).
+2026-11-28T21:14:13.098+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.c.stream.binder.BinderErrorChannel   : Channel 'rabbit-2011496449.springCloudBusInput.errors' has 2 subscriber(s).
+2026-11-28T21:14:13.105+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.i.a.i.AmqpInboundChannelAdapter      : started bean 'inbound.springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ'
+2026-11-28T21:14:13.107+02:00  INFO 7816 --- [product-service] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-11-28T21:14:13.218+02:00  INFO 7816 --- [product-service] [restartedMain] figuration$IntegrationJmxConfiguration$1 : Registering MessageChannel rabbit-2011496449.springCloudBusInput.errors
+2026-11-28T21:14:13.224+02:00  INFO 7816 --- [product-service] [restartedMain] c.ecommerce.product.ProductApplication   : Started ProductApplication in 2.014 seconds (process running for 673.966)
+2026-11-28T21:14:13.226+02:00  INFO 7816 --- [product-service] [restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
+2026-11-28T21:14:37.439+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] o.s.cloud.bus.event.RefreshListener      : Received remote refresh request.
+2026-11-28T21:14:37.456+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-11-28T21:14:37.468+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=product-service, profiles=[default], label=null, version=null, state=null
+2026-11-28T21:14:37.498+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-11-28T21:14:37.642+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] o.s.cloud.bus.event.RefreshListener      : Keys refreshed []
+2026-11-28T21:14:37.668+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] o.s.c.s.m.DirectWithAttributesChannel    : Channel 'product-service.springCloudBusOutput' has 1 subscriber(s).
+2026-11-28T21:14:37.687+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] o.s.a.r.c.CachingConnectionFactory       : Attempting to connect to: [localhost:5672]
+2026-11-28T21:14:37.697+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] o.s.a.r.c.CachingConnectionFactory       : Created new connection: rabbitConnectionFactory.publisher#d73985c:0/SimpleConnection@10cc0dbc [delegate=amqp://guest@127.0.0.1:5672/, localPort=56966]
+2026-11-28T21:14:37.702+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] o.s.amqp.rabbit.core.RabbitAdmin         : Auto-declaring a non-durable, auto-delete, or exclusive Queue (springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ) durable:false, auto-delete:true, exclusive:true. It will be redeclared if the broker stops and is restarted while the connection factory is alive, but all messages will be lost.
+2026-11-28T21:16:43.506+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] o.s.cloud.bus.event.RefreshListener      : Received remote refresh request.
+2026-11-28T21:16:43.519+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] o.s.c.c.c.ConfigServerConfigDataLoader   : Fetching config from server at : http://localhost:8888
+2026-11-28T21:16:43.531+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] o.s.c.c.c.ConfigServerConfigDataLoader   : Located environment: name=product-service, profiles=[default], label=null, version=null, state=null
+2026-11-28T21:16:43.636+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-11-28T21:16:43.778+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] o.s.cloud.bus.event.RefreshListener      : Keys refreshed []
+2026-11-28T21:16:43.788+02:00  INFO 7816 --- [product-service] [springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ-1] o.s.c.s.m.DirectWithAttributesChannel    : Channel 'product-service.springCloudBusOutput' has 1 subscriber(s).
+2026-11-28T21:17:38.286+02:00  INFO 7816 --- [product-service] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-28T21:17:38.289+02:00  INFO 7816 --- [product-service] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-11-28T21:17:38.301+02:00  INFO 7816 --- [product-service] [SpringApplicationShutdownHook] o.s.a.r.l.SimpleMessageListenerContainer : Waiting for workers to finish.
+2026-11-28T21:17:38.934+02:00  INFO 7816 --- [product-service] [SpringApplicationShutdownHook] o.s.a.r.l.SimpleMessageListenerContainer : Successfully waited for workers to finish.
+2026-11-28T21:17:38.935+02:00  INFO 7816 --- [product-service] [SpringApplicationShutdownHook] o.s.i.a.i.AmqpInboundChannelAdapter      : stopped bean 'inbound.springCloudBus.anonymous.tThP3GBkQoy-kw9tn0PhuQ'
+2026-11-28T21:17:38.936+02:00  INFO 7816 --- [product-service] [SpringApplicationShutdownHook] o.s.c.stream.binder.BinderErrorChannel   : Channel 'product-service.rabbit-2011496449.springCloudBusInput.errors' has 1 subscriber(s).
+2026-11-28T21:17:38.937+02:00  INFO 7816 --- [product-service] [SpringApplicationShutdownHook] o.s.c.stream.binder.BinderErrorChannel   : Channel 'product-service.rabbit-2011496449.springCloudBusInput.errors' has 0 subscriber(s).
+2026-11-28T21:17:38.951+02:00  INFO 7816 --- [product-service] [SpringApplicationShutdownHook] o.s.i.endpoint.EventDrivenConsumer       : Removing {logging-channel-adapter:_org.springframework.integration.errorLogger} as a subscriber to the 'errorChannel' channel
+2026-11-28T21:17:38.952+02:00  INFO 7816 --- [product-service] [SpringApplicationShutdownHook] o.s.i.channel.PublishSubscribeChannel    : Channel 'product-service.errorChannel' has 0 subscriber(s).
+2026-11-28T21:17:38.952+02:00  INFO 7816 --- [product-service] [SpringApplicationShutdownHook] o.s.i.endpoint.EventDrivenConsumer       : stopped bean '_org.springframework.integration.errorLogger'
+2026-11-28T21:17:38.958+02:00  INFO 7816 --- [product-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-28T21:17:38.961+02:00  INFO 7816 --- [product-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown initiated...
+2026-11-28T21:17:38.978+02:00  INFO 7816 --- [product-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-3 - Shutdown completed.
