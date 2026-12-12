@@ -7,6 +7,7 @@ import org.springframework.data.repository.query.Param;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;
+import java.util.Optional;
 import java.util.UUID;
 
 @Repository
@@ -16,5 +17,5 @@ public interface ProductRepo extends JpaRepository<Product, UUID> {
             "LIKE LOWER(CONCAT('%', :keyword, '%')) ")
     List<Product> searchProducts(@Param("keyword") String keyword);
 
-    Product getProductById(long id);
+    Optional<Product> findByIdAndAvailableTrue(UUID productId);
 }

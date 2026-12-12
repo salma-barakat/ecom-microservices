@@ -1,15 +1,23 @@
 package com.ecommerce.order.service;
 
+import com.ecommerce.order.clients.ProductServiceClient;
+import com.ecommerce.order.clients.UserServiceClient;
 import com.ecommerce.order.dto.AddToCartRequest;
 import com.ecommerce.order.dto.CartItemDTO;
 //import com.ecommerce.order.exception.InsufficientQuantityException;
 //import com.ecommerce.order.exception.ProductNotFoundException;
 //import com.ecommerce.order.exception.UserNotFoundException;
+import com.ecommerce.order.dto.ProductDTO;
+import com.ecommerce.order.dto.UserResponse;
+import com.ecommerce.order.exception.InsufficientQuantityException;
+import com.ecommerce.order.exception.ProductNotFoundException;
+import com.ecommerce.order.exception.UserNotFoundException;
 import com.ecommerce.order.mapper.CartItemMapper;
 import com.ecommerce.order.model.CartItem;
 import com.ecommerce.order.repo.CartItemRepo;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
+import lombok.extern.slf4j.Slf4j;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
@@ -21,26 +29,28 @@ import java.util.UUID;
 
 @Service
 @RequiredArgsConstructor
+@Slf4j
 public class CartService {
 
     private final CartItemRepo cartItemRepo;
-//    private final ProductRepo productRepo;
-//    private final UserRepo userRepo;
-    private static final Logger log =
-            LoggerFactory.getLogger(CartService.class);
+    private final ProductServiceClient productServiceClient;
+    private final UserServiceClient userServiceClient;
 
     public CartItemDTO addItem(UUID userId, AddToCartRequest cartItemRequest) {
         UUID productId = cartItemRequest.getProductId();
         log.info("Adding item: Get product by id {}", productId);
-//        Product product = getProduct(productId);
-//        if (product.getQuantity() < cartItemRequest.getQuantity()){
-//            log.info("Product quantity is {} while required is {}", product.getQuantity(), cartItemRequest.getQuantity());
-//            throw new InsufficientQuantityException("Product quantity less than requested quantity");
-//        }
-//
-//        log.info("Adding item: Get user by id {}", userId);
-//        Users user = getUser(userId);
-//
+        ProductDTO product = productServiceClient.getProductById(productId);
+        log.debug("product returned is: {}" , product.toString());
+
+        if (product.getQuantity() < cartItemRequest.getQuantity()){
+            log.warn("Product quantity is {} while required is {}", product.getQuantity(), cartItemRequest.getQuantity());
+            throw new InsufficientQuantityException("Product quantity less than requested quantity");
+        }
+
+        log.info("Adding item: Get user by id {}", userId);
+        UserResponse user = userServiceClient.getUserDetails(userId);
+        log.debug("user returned is: {}" , user.toString());
+
         log.info("Adding item: checking if item already exists");
         Optional<CartItem> existingItem = cartItemRepo.findByUserIdAndProductId(userId, productId);
         CartItem cartItem;

@@ -7,6 +7,7 @@ import com.ecommerce.product.mapper.ProductMapper;
 import com.ecommerce.product.model.Product;
 import com.ecommerce.product.repo.ProductRepo;
 import com.ecommerce.product.util.PropertyCopyUtils;
+import lombok.extern.slf4j.Slf4j;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -18,14 +19,12 @@ import java.time.Instant;
 import java.util.List;
 import java.util.UUID;
 
+@Slf4j
 @Service
 public class ProductService {
 
     @Autowired
     ProductRepo repo;
-
-    private static final Logger log =
-            LoggerFactory.getLogger(ProductService.class);
 
     public List<Product> getProducts(){
         log.info("Fetching all products");
@@ -34,7 +33,7 @@ public class ProductService {
 
     public Product getProductById(UUID productId) {
         log.info("Fetching product with id {}", productId);
-        return repo.findById(productId).orElseThrow(
+        return repo.findByIdAndAvailableTrue(productId).orElseThrow(
                 ()-> {
                     log.warn("Product with id {} not found", productId);
                     return new ProductNotFoundException("Product not found with id " + productId);

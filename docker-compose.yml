@@ -9,7 +9,7 @@ services:
     ports:
       - "27017:27017"
     volumes:
-      - backend:/data/db
+      - mongoVolume:/data/db
 
   rabbitmq:
     image: rabbitmq:latest
@@ -21,8 +21,9 @@ services:
       - "5672:5672"
       - "15672:15672"
     volumes:
-      - backend:/var/lib/rabbitmq
+      - rabbitmqVolume:/var/lib/rabbitmq
     restart: unless-stopped
 
 volumes:
-  backend:
+  mongoVolume:
+  rabbitmqVolume:

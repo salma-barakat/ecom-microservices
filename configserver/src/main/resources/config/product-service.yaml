@@ -31,10 +31,22 @@ management:
         include:
           - "*"
 
+eureka:
+  client:
+    fetch-registry: true
+    register-with-eureka: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+
 server:
   port: 8081
 
 logging:
   file:
-    name: logs/ecommerceProduct.log
+    name: logs/product-service.log
+  logback:
+    rollingpolicy:
+      max-file-size: 50MB
+      max-history: 300
+
 

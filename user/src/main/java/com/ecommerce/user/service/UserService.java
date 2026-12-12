@@ -1,7 +1,9 @@
 package com.ecommerce.user.service;
 
+import com.ecommerce.user.exception.UserNotFoundException;
 import com.ecommerce.user.model.Users;
 import com.ecommerce.user.repo.UserRepo;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.authentication.AuthenticationManager;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
@@ -9,7 +11,11 @@ import org.springframework.security.core.Authentication;
 import org.springframework.security.crypto.bcrypt.BCryptPasswordEncoder;
 import org.springframework.stereotype.Service;
 
+import java.util.Optional;
+import java.util.UUID;
+
 @Service
+@Slf4j
 public class UserService {
 
     @Autowired
@@ -38,5 +44,16 @@ public class UserService {
         else{
             return "fail";
         }
+    }
+
+    public Users getUserDetails(UUID userId) {
+        log.info("inside getUserDetails for user with id: " + userId);
+        Optional<Users> user = userRepo.findById(userId);
+        if(user.isEmpty()){
+            log.warn("User not found with id: {}" , userId);
+            throw new UserNotFoundException("User not found with id: " + userId);
+        }
+        log.info("user is: {}", user.toString());
+        return user.get();
     }
 }
