@@ -45,7 +45,7 @@ logging:
   file:
     name: logs/product-service.log
   logback:
-    rollingpolicy:
+    rolling policy:
       max-file-size: 50MB
       max-history: 300
 

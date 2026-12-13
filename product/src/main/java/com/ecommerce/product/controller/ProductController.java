@@ -24,7 +24,7 @@ import java.util.UUID;
 public class ProductController {
     private final ProductService productService;
 
-    @GetMapping({""})
+    @GetMapping
     public ResponseEntity<List<ProductDTO>> getProducts(){
         List<ProductDTO> productDTOS =
                 productService.getProducts().stream().map(ProductMapper::toDTO).toList();

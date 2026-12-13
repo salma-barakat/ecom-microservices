@@ -38,7 +38,7 @@ logging:
   file:
     name: logs/order-service.log
   logback:
-    rollingpolicy:
+    rolling policy:
       max-file-size: 50MB
       max-history: 300
 

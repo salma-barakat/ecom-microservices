@@ -1,0 +1,17 @@
+spring:
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+server:
+  port: 8080
+
+logging:
+  file:
+    name: logs/gateway.log
+  logback:
+    rolling policy:
+      max-file-size: 50MB
+      max-history: 300
