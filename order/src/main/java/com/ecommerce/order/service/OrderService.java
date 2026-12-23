@@ -6,8 +6,7 @@ import com.ecommerce.order.model.*;
 import com.ecommerce.order.repo.OrderRepo;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -17,12 +16,11 @@ import java.util.UUID;
 
 @Service
 @RequiredArgsConstructor
+@Slf4j
 public class OrderService {
     @Autowired
     private final OrderRepo orderRepo;
     private final CartService cartService;
-    private static final Logger log =
-            LoggerFactory.getLogger(OrderService.class);
 
     @Transactional
     public OrderDTO createOrder(UUID userId) {

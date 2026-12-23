@@ -24,7 +24,7 @@ public class GatewayConfig {
                         .uri("lb://user-service"))
 
                 .route("order-service", r -> r
-                        .path("/orders/**", "/cart/**")
+                        .path("/order/**", "/cart/**")
                         .filters(f -> f.rewritePath("/(?<segment>.*)",
                                 "/api/${segment}"))
                         .uri("lb://order-service"))
